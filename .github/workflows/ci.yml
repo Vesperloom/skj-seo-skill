@@ -1,0 +1,14 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  auditor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Syntax check
+        run: python3 -m py_compile scripts/seo_audit.py
+      - name: Smoke test against a live site
+        run: python3 scripts/seo_audit.py https://example.com --json

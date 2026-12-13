@@ -1,0 +1,5 @@
+cluster,intent,target_url,page_type,priority,status,notes
+چت جی پی تی فارسی رایگان بدون فیلترشکن,transactional,/chatgpt/,landing,P0,planned,head commercial cluster
+چت با هوش مصنوعی,commercial,/,landing,P0,live,homepage
+بهترین هوش مصنوعی رایگان,commercial,/blog/best-free-ai/,listicle,P1,planned,refresh yearly
+پرامپت آماده فارسی,informational,/blog/persian-prompts/,guide,P2,planned,link magnet
