@@ -1,4 +1,5 @@
 <div align="center">
+<img src="assets/banner.png" width="100%" alt="SKJ SEO Skill — the elite SEO operating system for AI agents" />
 
 # 🔥 SKJ SEO Skill
 
@@ -53,6 +54,10 @@ International / hreflang · Local · Ecommerce · AI Search (GEO) · Search Cons
 | Proof | Claims | **Bundled auditor script** + real example audit in this repo |
 
 ## ⚡ Quick start
+
+```bash
+npx skills add Vesperloom/skj-seo-skill
+```
 
 ### 1 · Give the skill to your agent (30 seconds)
 
